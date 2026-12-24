@@ -33,11 +33,11 @@ flowchart LR
 | --- | --- |
 | `manifest.yml` | Original Forge issue-action, administration page, resolver and resources; neutral module identifiers and placeholder registration ID. |
 | `src/index.js` | Original Forge resolver, OAuth/token lifecycle, paginated worklog and Jira user/signature retrieval. |
-| `static/hello-world/src/App.js` | Original Forge extension-context routing to report or administration. |
-| `static/hello-world/src/report-page.js` | Actual React SignatureCanvas components, issue attachment retrieval, worklogs, PDF-lib rendering, signature/initials extraction and Jira attachment submission. |
-| `static/hello-world/src/config-page.js` | Original administrator UI and technician-signature canvas. |
-| `static/hello-world/src/report-config.js` | Generic replacement for deployment-specific work-order and site custom field IDs. |
-| `static/hello-world/src/report-tools.js` | Earlier report helper retained with generic report text and proprietary sample removed. |
+| `static/field-service-signoff/src/App.js` | Original Forge extension-context routing to report or administration. |
+| `static/field-service-signoff/src/report-page.js` | Actual React SignatureCanvas components, issue attachment retrieval, worklogs, PDF-lib rendering, signature/initials extraction and Jira attachment submission. |
+| `static/field-service-signoff/src/config-page.js` | Original administrator UI and technician-signature canvas. |
+| `static/field-service-signoff/src/report-config.js` | Generic replacement for deployment-specific work-order and site custom field IDs. |
+| `static/field-service-signoff/src/report-tools.js` | Earlier report helper retained with generic report text and proprietary sample removed. |
 
 ## Source review, not a deployment
 

@@ -18,7 +18,7 @@ modules:
       handler: index.handler
 resources:
   - key: main
-    path: static/hello-world/build
+    path: static/field-service-signoff/build
 app:
   id: ari:cloud:ecosystem::app/00000000-0000-0000-0000-000000000000
   licensing:
