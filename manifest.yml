@@ -1,0 +1,46 @@
+modules:
+  jira:issueAction:
+    - key: field-service-signature-issue-action
+      resource: main
+      resolver:
+        function: fieldServiceReportResolver
+      viewportSize: xlarge
+      title: Field Service Signoff Report
+  jira:adminPage:
+    - key: field-service-signature-admin-page
+      resource: main
+      resolver:
+        function: fieldServiceReportResolver
+      title: Field Service Signoff Report
+      useAsConfig: true
+  function:
+    - key: fieldServiceReportResolver
+      handler: index.handler
+resources:
+  - key: main
+    path: static/hello-world/build
+app:
+  id: ari:cloud:ecosystem::app/00000000-0000-0000-0000-000000000000
+  licensing:
+    enabled: true
+  runtime:
+    name: nodejs18.x
+permissions:
+  scopes:
+    - 'read:jira-work'
+    - 'write:jira-work'
+    - 'storage:app'
+    - read:issue-details:jira
+    - read:issue-worklog:jira
+    - read:application-role:jira
+    - read:group:jira
+    - read:user:jira
+    - read:avatar:jira
+  external:
+    fetch:
+      backend:
+        - 'https://api.tempo.io'
+        - 'https://*.atlassian.net'
+  content:
+    styles:
+      - 'unsafe-inline'
