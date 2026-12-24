@@ -15,3 +15,7 @@ Changes are limited to neutral names and billing report text, removal of embedde
 - Source and package lockfiles were searched for recognizable private key/token formats, former company/customer references, original custom field IDs, original registration IDs and embedded image literals. The sanitized tracked source produced no matches.
 
 A future, separately authorized production reinstallation requires updated dependencies, newly registered Forge app, reviewed administrator and issue-user authorization, minimized scopes, server-side secret lifecycle, signature data handling and synthetic workflow testing. These are not claims of work completed in this snapshot.
+
+## Synthetic documentation walkthrough
+
+A separate temporary local harness rendered the original report-page component with mocked Forge APIs and a fictional attached work request. Both canvases were exercised, and the original PDF-lib routine generated the two-page sample report. The mock intercepted all three attachment submissions; no Jira or Tempo calls were made. All ten worklogs and 690 minutes were independently verified. The production frontend build, live deployment, and native mobile Jira behavior remain untested. See [synthetic capture notes](synthetic-example/ASSET-NOTES.md).
